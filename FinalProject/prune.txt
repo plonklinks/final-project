@@ -1,0 +1,6 @@
+Configuration: 
+[18, 48, 'M', 106, 128, 'M', 235, 241, 232, 216, 'M', 144, 24, 8, 1, 'M', 1, 1, 1, 251]
+Number of parameters: 
+2231773
+Test accuracy: 
+tensor(0.1959)
